@@ -1,6 +1,6 @@
 # 🛒 E-Commerce Microservices Platform
 
-[![Build Status](https://github.com/codergoel/ecommerce-microservices-platform/workflows/🚀%20CI%2FCD%20Pipeline/badge.svg)](https://github.com/codergoel/ecommerce-microservices-platform/actions)
+[![Build Status](https://github.com/bigbugsmaller/E-Commerce-Microservices-Platform/workflows/🚀%20CI%2FCD%20Pipeline/badge.svg)](https://github.com/bigbugsmaller/E-Commerce-Microservices-Platform/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.java.net/projects/jdk/21/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4+-green.svg)](https://spring.io/projects/spring-boot)
